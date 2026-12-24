@@ -10,6 +10,14 @@
 
 A one-column resume with the photo and name at the top, bold blue section headings and serif body text. For professionals in any field who want a plain, clean layout.
 
+## Who this is for
+
+A one-column resume with the photo and name at the top, bold blue section headings and serif body text.
+
+## Keywords
+
+Onyx Classic resume template, Onyx Classic resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
